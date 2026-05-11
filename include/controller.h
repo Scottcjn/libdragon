@@ -77,7 +77,7 @@ extern "C" {
  * 
  * @{
  */
-/** @brief No error occured */
+/** @brief No error occurred */
 #define ERROR_NONE          0x0
 /** @brief Command not recognized or malformed */
 #define ERROR_BAD_COMMAND   0x1
