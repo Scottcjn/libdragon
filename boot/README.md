@@ -29,7 +29,7 @@ actually loading the main binary and run it.
  * Development version available for easy and fast development cycle: using
    a pre-signed trampoline, it is not required to sign the binary at every change.
    Moreover, the development version isn't severely size limited and in fact
-   also links a minmal debugging library that allows to log both via USB
+   also links a minimal debugging library that allows to log both via USB
    in flashcarts and in emulators.
  * Beautiful visual error screens in case the ELF file is not found or is not
    compatible. The error screen is minimal for size constraint, make sure
