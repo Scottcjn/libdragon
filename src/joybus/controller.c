@@ -214,7 +214,7 @@ void controller_read_gc_origin( struct controller_origin_data * outdata )
  *             Number of bytes in the send payload
  *             (not including command ID).
  * @param      recv_len
- *             Number of bytes in the recieve payload.
+ *             Number of bytes in the receive payload.
  * @param[in]  send_data
  *             Buffer of send_len bytes to send to the Joybus device
  *             (not including command ID byte).

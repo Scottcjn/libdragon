@@ -850,7 +850,7 @@ void rsp_opus_comb_filter_dual(opus_val32 *y, opus_val32 *x, int T0, int T1, int
 extern void deemphasis(celt_sig *in[], opus_val16 *pcm, int N, int C, int downsample, const opus_val16 *coef,
       celt_sig *mem, int accum);
 
-/** @brief Run the emphasis filter on teh RSP */
+/** @brief Run the emphasis filter on the RSP */
 void rsp_opus_deemphasis(celt_sig *in[], opus_val16 *pcm, int N, int C, int downsample, const opus_val16 *coef,
       celt_sig *mem, int accum)
 {

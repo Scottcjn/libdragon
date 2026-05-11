@@ -346,7 +346,7 @@ typedef struct rdpq_blitparms_s {
  * 
  * The parameters that describe the transformations to perform are passed in
  * the @p parms structure. The structure contains a lot of fields, but it has
- * been designed so that most of them can be simply initalized to zero to
+ * been designed so that most of them can be simply initialized to zero to
  * disable advanced behaviors (and thus simply left unmentioned in an inline
  * initialization). 
  * 
